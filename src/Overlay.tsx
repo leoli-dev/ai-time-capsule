@@ -204,7 +204,7 @@ export function Detail({goIssue,item:e,group,saved,toggle,goTopic,move,follow,br
         </div>}
         {story?.lead===e.id&&<Evidence story={story}/>}
         {dossier&&dossierPosts.has(e.id)&&<button className="related dossier-more" onClick={dossier}><BookOpen size={16}/>{tr('圣诞帖核查 · 对照 18 条说法')}<ArrowUpRight size={16}/></button>}
-        <div className="tags">{Array.from(new Set(e.tags)).map(tag=><button key={tag} title={tr('搜索 ')+tag} onClick={()=>findTag(tag)}># {tag}</button>)}</div>
+        <div className="tags">{e.tags.map(tag=><button key={tag} title={tr('搜索 ')+tag} onClick={()=>findTag(tag)}># {tag}</button>)}</div>
         <div className="sheet-line"><h3>{tr('资料来源')} <em>{e.sources.length}</em></h3><Cite e={e}/></div>
         {e.sources.map(([t,url])=><a href={url} key={url} rel="noopener noreferrer" target="_blank" className="source" onFocus={stop}>
           <span>{t}<small>{new URL(url).hostname.replace(/^www\./,'')}{accessNote(url)&&tr(' · 访问可能受限')}</small></span><ExternalLink size={16}/></a>)}

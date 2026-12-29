@@ -158,11 +158,14 @@ for lang in ("en", "fr"):
     for year, story in edition["yearInReview"].items():
         assert story["events"] == source["yearInReview"][year]["events"]
         assert story["summary"] in guide and story["music"] in guide
+    for entry in edition["events"] + edition["issues"]:
+        assert len(set(entry["tags"])) == len(entry["tags"]), (lang, entry["id"])
     for a, b, row in zip(events, edition["events"], translated_rows):
         for field in ("id", "date", "cat", "art"):
             assert a[field] == b[field]
         assert [r[1] for r in a["sources"]] == [r[1] for r in b["sources"]]
         assert b["title"] == row[2] and b["intro"] == row[6] and b["insight"] == row[7]
+        assert ", ".join(b["tags"]) == row[8]
         assert b["title"] in timeline and b["intro"] in timeline and b["insight"] in timeline
     for topic in edition["topics"]:
         name = "essays/" + topic["id"] + ".md"

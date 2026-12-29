@@ -1,4 +1,4 @@
-import { categories, clearSearchCache, rememberKeywords, type Item } from './schema.ts'
+import { categories, clearSearchCache, normalize, rememberKeywords, type Item } from './schema.ts'
 import { topics } from './topics.ts'
 import { fields, issues } from './issues.ts'
 import { claims, clocks, firms, postTrail, verdicts, witnesses } from './dossier.ts'
@@ -32,11 +32,16 @@ export function createTranslator(events:Item[], translations:Record<string,strin
     const terms=[e.title,e.org,...e.tags]
     rememberKeywords(e,terms.flatMap(w=>[w,...(translations[w]??[])]))
   }
+  // Some Chinese keywords and their English aliases translate to the same tag.
+  // Keep the full lists bound for future switches and for cross-language search.
+  const tagLists=[...events,...issues].map(record=>({record,all:record.tags}))
   index(archiveContent(events))
   return (next:Locale)=>{
     setLocale(next)
     for(const {target,key,original,variants} of bindings)
       target[key]=choose(original,variants[0],variants[1])
+    for(const {record,all} of tagLists)
+      record.tags=next==='zh' ? all : [...new Map(all.map(tag=>[normalize(tag),tag])).values()]
     clearSearchCache()
   }
 }

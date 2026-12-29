@@ -7,7 +7,7 @@ import {asCSV,asJSON,collectionText,dossierText,issueText,reportText,topicText} 
 import {annual, type Year} from '../src/years'
 import {languages,preferredLocale,storageName,displayMonth} from '../src/i18n'
 import {localize} from '../src/localizedArchive'
-import {search} from '../src/schema'
+import {normalize,search} from '../src/schema'
 import {topics} from '../src/topics'
 import {printHeight} from '../src/poster'
 import {Score, trackUrl} from '../src/soundtrack'
@@ -84,6 +84,24 @@ it('round trips all archive fields, stable IDs and source URLs across languages'
   localize('zh')
   expect(events.map(e=>[e.id,e.title,e.org,e.tags.join('|'),...e.sources.map(x=>x[1])])).toEqual(sourceRows)
   expect(displayMonth('202612')).toBe('2026 年 12 月')
+})
+
+it('keeps distinct keywords in every export and restores original Chinese aliases',()=>{
+  const zh=asJSON(events)
+  for(const lang of ['fr','en','fr'] as const){
+    localize(lang)
+    const records=JSON.parse(asJSON(events))
+    for(const row of [...records.events,...records.issues]){
+      expect(new Set(row.tags.map(normalize)).size, row.id).toBe(row.tags.length)
+    }
+    expect(eventOf('clay').org).toContain('Clay')
+    expect(eventOf('brutalist').org).toContain('Brady Corbet')
+    expect(eventOf('slop-word').tags).not.toContain(lang==='fr'?'Hydrologie':'Hydrology')
+    expect(eventOf('flood').tags).toContain(lang==='fr'?'Hydrologie':'Hydrology')
+    expect(eventOf('hf-incident').tags).toContain('Hugging Face')
+  }
+  localize('zh')
+  expect(asJSON(events)).toBe(zh)
 })
 
 it('can find the requested cases across scripts, punctuation and accents',()=>{

@@ -46,6 +46,13 @@ const expectTerms=(id,english,french)=>{
 expectTerms('deepseek-llm',/\b2 trillion\b/,/\b2\s000 milliards\b/)
 expectTerms('hf-review',/\b70,000 messages\b/,/\b70\s000 messages\b/)
 for(const id of ['kimi-k2','kimi-think','kimi3','kimi32'])expectTerms(id,/Moonshot AI/,/Moonshot AI/)
+expectTerms('class-detector',/Vanderbilt/,/Vanderbilt/)
+expectTerms('xmas-cn',/@Zen_with_AI/,/@Zen_with_AI/)
+for(const id of ['class-detector','vanderbilt']){
+  const record=byID.get(id)
+  for(const name of [record.org,record.sources[0][0]])
+    for(const translated of dictionary.get(name))assert.match(translated,/Vanderbilt/)
+}
 assert.deepEqual(Object.keys(annual),years)
 const titles=new Set()
 for(const [year,story] of Object.entries(annual)){
