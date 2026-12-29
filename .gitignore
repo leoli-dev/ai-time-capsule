@@ -1,0 +1,11 @@
+node_modules/
+dist/
+qa/
+release/
+.DS_Store
+*.log
+*.dat
+.env*
+*.local
+__pycache__/
+*.tsbuildinfo

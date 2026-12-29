@@ -1,0 +1,61 @@
+.tracks .viz-head{flex-wrap:wrap}
+.tracks .periods{display:flex;padding:3px;gap:2px;background:#0a0f19;border:1px solid var(--line);border-radius:10px}
+.periods>button{font:500 14px var(--number);color:#a4b4c9;min-height:30px;border-radius:7px;padding:4px 14px;text-align:center}
+.periods>button:first-child{font-size:13px}
+.periods>button:hover{color:#eef6ff}
+.periods>button[aria-pressed=true]{color:#e9f2ff;background:#223048}
+.pan-controls{display:flex;align-items:center;font-size:12px;color:#a6b6cf;gap:8px;margin:10px 0 -6px}
+.pan-controls span{margin-right:auto}
+.pan-controls .icon-control{border:1px solid #ffffff22;width:32px;height:32px}
+.lanes-scroll{overflow:auto;scrollbar-width:thin;scrollbar-color:#354762 transparent;overscroll-behavior-inline:contain;margin:20px 0 16px}
+.lanes{--names:124px;--side:43px;min-width:1018px;position:relative;padding-block:29px 9px}
+.lanes-grid{position:absolute;inset:0 var(--side) 10px calc(var(--names) + var(--side));pointer-events:none}
+.lanes-grid span{position:absolute;top:26px;bottom:0;border-left:1px dashed #3b476273}
+.lanes-grid i{position:absolute;top:-24px;transform:translateX(-50%);color:#9fadc4;font:500 13px var(--number);white-space:nowrap}
+.lane{display:grid;grid-template-columns:var(--names) 1fr;position:relative}
+.lab{position:sticky;left:0;display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;z-index:2;background:#0e1422;border-right:1px solid #2e374a}
+.lab .art-mark{width:23px;height:23px;filter:brightness(0) invert(1);object-fit:contain}
+.lane-models{height:68px;position:relative;margin-inline:var(--side)}
+.lane-models::before,.lane-line{content:'';pointer-events:none;background:#232d42;position:absolute;top:50%;height:1px;left:calc(-1 * var(--side));right:calc(-1 * var(--side))}
+.lane-line{background:var(--brand);opacity:.62}
+.release-marker{position:absolute;transform:translateX(-50%);display:grid;align-items:center;justify-content:center;min-width:24px;height:32px;white-space:nowrap;z-index:1;outline-offset:0}
+.release-marker.above{bottom:50%;padding-bottom:6px}
+.release-marker.below{top:50%;padding-top:6px}
+.release-marker>span{font:500 12.5px var(--number);color:#cfdbed;line-height:20px;padding:0 3px;border-radius:4px}
+.release-marker>i{position:absolute;width:9px;height:9px;background:var(--brand);border-radius:10px;left:50%;translate:-50% 50%;bottom:0;box-shadow:0 0 0 2.8px #0e1422}
+.release-marker.below>i{bottom:100%}
+.release-marker.above.tight>i{bottom:6px}
+.release-marker.below.tight>i{bottom:calc(100% - 6px)}
+.release-marker.above.tight>span{transform:translateY(-5px)}
+.release-marker.below.tight>span{transform:translateY(5px)}
+.release-marker:hover>i,.release-marker.lit>i,.release-marker:focus-visible>i{box-shadow:0 0 0 2px #0e1422,0 0 0 3px var(--brand),0 0 13px 1px var(--brand)}
+.release-marker:hover span,.release-marker.lit span,.release-marker:focus-visible span{color:var(--brand);text-shadow:0 0 20px color-mix(in srgb,var(--brand) 50%,transparent)}
+.focus-model{display:flex;align-items:center;gap:16px;min-height:55px;padding:13px 18px;background:#1823389c;border-radius:10px;width:100%;font-size:14px}
+.focus-model:hover{background:#1b2b46}
+.focus-model time{color:var(--blue);font:500 14px var(--number)}
+.focus-model span{color:#adbed6;font-size:12px}
+.focus-model svg{margin-left:auto;color:var(--blue)}
+@media(min-width:831px) and (max-width:1200px){
+  .lanes{--names:111px;min-width:925px;--side:38px}
+  .release-marker>span{font-size:12px;padding-inline:1px}
+  .lab{gap:8px;font-size:13px}
+}
+@media(max-width:830px){
+  .tracks .viz-head{gap:13px}
+  .lanes{--names:102px;min-width:1016px}
+  .lab{font-size:12px;gap:6px}
+  .lab .art-mark{width:19px;height:19px}
+}
+@media(max-width:690px){
+  .tracks .periods{width:100%;justify-content:space-between}
+  .periods>button{flex:auto;font-size:13px;padding:5px 4px}
+  .viz.tracks>p{font-size:12px}
+  .lanes-scroll{margin-top:17px}
+  .lanes{--names:72px;min-width:987px}
+  .lab{flex-direction:column;justify-content:center;gap:4px;align-items:flex-start;font-size:11px}
+  .lab .art-mark{width:18px;height:18px}
+  .focus-model{display:grid;grid-template-columns:1fr 20px;padding:11px;gap:5px;font-size:13px}
+  .focus-model svg{grid-area:1/2/span 2}
+  .focus-model time{font-size:13px}
+  .focus-model span{display:none}
+}

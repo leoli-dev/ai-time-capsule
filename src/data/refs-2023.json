@@ -1,0 +1,1016 @@
+{
+  "school-network": [
+    [
+      "Chalkbeat · 教育部门答复",
+      "https://www.chalkbeat.org/newyork/2023/1/3/23537987/nyc-schools-ban-chatgpt-writing-artificial-intelligence/"
+    ]
+  ],
+  "cnet-error": [
+    [
+      "《华盛顿邮报》· 自动写作引发的争议",
+      "https://www.washingtonpost.com/media/2023/01/17/cnet-ai-articles-journalism-corrections/"
+    ],
+    [
+      "Futurism · 对 CNET 内容生产的追踪",
+      "https://futurism.com/cnet-ai-articles-label"
+    ]
+  ],
+  "kenya": [
+    [
+      "TIME · 项目合同与标注人员访谈",
+      "https://time.com/6247678/openai-chatgpt-kenya-workers/report/"
+    ]
+  ],
+  "ms-openai": [
+    [
+      "Microsoft and OpenAI extend partnership - The Official Microsoft Blog",
+      "https://blogs.microsoft.com/blog/2023/01/23/microsoftandopenaiextendpartnership/"
+    ]
+  ],
+  "nature-author": [
+    [
+      "Nature · 透明科研与工具使用原则",
+      "https://www.nature.com/articles/d41586-023-00191-1"
+    ],
+    [
+      "NISO · 期刊政策简报",
+      "https://www.niso.org/niso-io/2023/01/springer-nature-sets-policy-using-chatgpt"
+    ],
+    [
+      "Springer Nature · 编辑政策说明",
+      "https://group.springernature.com/gp/group/guidance-for-researchers-on-use-of-ai-in-publishing/27826144"
+    ]
+  ],
+  "musiclm": [
+    [
+      "MusicLM: Generating Music From Text",
+      "https://arxiv.org/abs/2301.11325"
+    ]
+  ],
+  "classifier": [
+    [
+      "OpenAI · 分类器发布说明和后续更新",
+      "https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text/"
+    ]
+  ],
+  "chat-surge": [
+    [
+      "路透社 · 瑞银的估算与数据来源",
+      "https://www.investing.com/news/world-news/chatgpt-sets-record-for-fastestgrowing-user-base--analyst-note-2993773"
+    ],
+    [
+      "路透社 · 同期转载",
+      "https://finance.yahoo.com/news/chatgpt-sets-record-fastest-growing-190133828.html"
+    ]
+  ],
+  "chat-plus": [
+    [
+      "OpenAI · 订阅试点",
+      "https://openai.com/index/chatgpt-plus/"
+    ]
+  ],
+  "replika": [
+    [
+      "意大利数据保护局 · 对 Replika 的临时措施（含英文）",
+      "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/9852506"
+    ],
+    [
+      "欧洲数据保护委员会 · 后续处罚与背景",
+      "https://www.edpb.europa.eu/news/ai-the-italian-supervisory-authority-fines-company-behind-chatbot-replika_en"
+    ]
+  ],
+  "bard": [
+    [
+      "An important next step on our AI journey",
+      "https://blog.google/intl/en-africa/products/explore-get-answers/an-important-next-step-on-our-ai-journey/"
+    ]
+  ],
+  "bing": [
+    [
+      "Reinventing search with a new AI-powered Microsoft Bing and Edge, your copilot for the web - The Official Microsoft Blog",
+      "https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-microsoft-bing-and-edge-your-copilot-for-the-web/"
+    ]
+  ],
+  "toolformer": [
+    [
+      "Toolformer: Language Models Can Teach Themselves to Use Tools",
+      "https://arxiv.org/abs/2302.04761"
+    ],
+    [
+      "延伸阅读 · ReAct（2022）",
+      "https://research.google/blog/react-synergizing-reasoning-and-acting-in-language-models/"
+    ]
+  ],
+  "controlnet": [
+    [
+      "Adding Conditional Control to Text-to-Image Diffusion Models",
+      "https://arxiv.org/abs/2302.05543"
+    ]
+  ],
+  "sydney": [
+    [
+      "微软必应 · 更新单次会话限制",
+      "https://blogs.bing.com/search/2023/2/The-new-Bing-Edge-Updates-to-Chat/"
+    ],
+    [
+      "The Guardian · Kevin Roose 与 Sydney 的对话",
+      "https://www.theguardian.com/technology/2023/feb/17/i-want-to-destroy-whatever-i-want-bings-ai-chatbot-unsettles-us-reporter"
+    ]
+  ],
+  "prompt": [
+    [
+      "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT",
+      "https://arxiv.org/abs/2302.11382"
+    ],
+    [
+      "延伸阅读 · Chain-of-Thought Prompting（2022）",
+      "https://arxiv.org/abs/2201.11903"
+    ]
+  ],
+  "zarya": [
+    [
+      "美国版权局 · 致作者律师的决定信",
+      "https://www.copyright.gov/docs/zarya-of-the-dawn.pdf"
+    ]
+  ],
+  "llama": [
+    [
+      "Introducing LLaMA: A foundational, 65-billion-parameter language model",
+      "https://ai.meta.com/blog/large-language-model-llama-meta-ai"
+    ]
+  ],
+  "chatapi": [
+    [
+      "Introducing ChatGPT and Whisper APIs",
+      "https://openai.com/index/introducing-chatgpt-and-whisper-apis/"
+    ],
+    [
+      "Introducing ChatGPT and Whisper APIs - Announcements",
+      "https://community.openai.com/t/introducing-chatgpt-and-whisper-apis/80485"
+    ]
+  ],
+  "llama-cpp": [
+    [
+      "You can now run a GPT-3-level AI model on your laptop, phone, and Raspberry Pi - Ars Technica",
+      "https://arstechnica.com/information-technology/2023/03/you-can-now-run-a-gpt-3-level-ai-model-on-your-laptop-phone-and-raspberry-pi/"
+    ],
+    [
+      "llama.cpp · 项目仓库",
+      "https://github.com/ggml-org/llama.cpp"
+    ]
+  ],
+  "alpaca": [
+    [
+      "Alpaca · A Strong, Replicable Instruction-Following Model",
+      "https://crfm.stanford.edu/2023/03/13/alpaca"
+    ]
+  ],
+  "gpt4": [
+    [
+      "GPT-4",
+      "https://openai.com/index/gpt-4-research/"
+    ]
+  ],
+  "claude": [
+    [
+      "Introducing Claude",
+      "https://www.anthropic.com/news/introducing-claude"
+    ]
+  ],
+  "glm": [
+    [
+      "清华&智谱 GLM 系列模型",
+      "https://keg.cs.tsinghua.edu.cn/yuxiao/papers/slides-2023-chatglm-agent.pdf#page=10"
+    ],
+    [
+      "ChatGLM-6B 项目与模型说明",
+      "https://github.com/zai-org/ChatGLM-6B"
+    ]
+  ],
+  "khanmigo": [
+    [
+      "可汗学院 · 试点通知",
+      "https://support.khanacademy.org/hc/en-us/community/posts/13992414612877-Introducing-Khanmigo"
+    ],
+    [
+      "可汗学院 · 年度回顾",
+      "https://blog.khanacademy.org/khanmigo-top-ai-in-education-moments-of-2023-the-year-artificial-intelligence-dominated-education-news-kl/"
+    ]
+  ],
+  "mj5": [
+    [
+      "AI-imager Midjourney v5 stuns with photorealistic images—and 5-fingered hands - Ars Technica",
+      "https://arstechnica.com/information-technology/2023/03/ai-imager-midjourney-v5-stuns-with-photorealistic-images-and-5-fingered-hands/"
+    ]
+  ],
+  "ernie": [
+    [
+      "AI tech firms eager to join chatbot trend",
+      "https://subsites.chinadaily.com.cn/wic/2023-03/31/c_874017.htm"
+    ],
+    [
+      "Baidu rolls out AI chatbot service to public",
+      "https://english.news.cn/20230831/252c72ce445946c7880cce995a830115/c.html"
+    ]
+  ],
+  "copilot": [
+    [
+      "Introducing Microsoft 365 Copilot – your copilot for work - The Official Microsoft Blog",
+      "https://blogs.microsoft.com/blog/2023/03/16/introducing-microsoft-365-copilot-your-copilot-for-work/"
+    ]
+  ],
+  "m365": [
+    [
+      "微软 · 首次介绍 Microsoft 365 Copilot",
+      "https://blogs.microsoft.com/blog/2023/03/16/introducing-microsoft-365-copilot-your-copilot-for-work/"
+    ]
+  ],
+  "chat-leak": [
+    [
+      "OpenAI · 3 月 20 日 ChatGPT 停机原因",
+      "https://openai.com/index/march-20-chatgpt-outage/"
+    ]
+  ],
+  "fake-family": [
+    [
+      "美国联邦贸易委员会 · 消费者警示",
+      "https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes"
+    ],
+    [
+      "得州公共安全部 · 当时转载的消费警示",
+      "https://www.dps.texas.gov/sites/default/files/documents/informationtechnology/cyber/newsletters/2023/2023-04.pdf"
+    ],
+    [
+      "美国联邦通信委员会 · 文件与原警示引用",
+      "https://docs.fcc.gov/public/attachments/FCC-23-101A1_Rcd.pdf"
+    ]
+  ],
+  "firefly": [
+    [
+      "Adobe · Firefly 首次公告",
+      "https://news.adobe.com/news/news-details/2023/adobe-unveils-firefly-a-family-of-new-creative-generative-ai"
+    ]
+  ],
+  "pause-letter": [
+    [
+      "Pause Giant AI Experiments: An Open Letter - Future of Life Institute",
+      "https://futureoflife.org/open-letter/pause-giant-ai-experiments/"
+    ],
+    [
+      "Elon Musk joins call for pause in creation of giant AI ‘digital minds’ | AI (artificial intelligence) | The Guardian",
+      "https://www.theguardian.com/technology/2023/mar/29/elon-musk-joins-call-for-pause-in-creation-of-giant-ai-digital-minds?page=1"
+    ]
+  ],
+  "plugins": [
+    [
+      "ChatGPT plugins",
+      "https://openai.com/index/chatgpt-plugins/"
+    ]
+  ],
+  "pope-coat": [
+    [
+      "Full Fact · 白羽绒服图片的出处",
+      "https://fullfact.org/news/puffer-coat-pope-ai-generated/"
+    ],
+    [
+      "法新社 · 教皇街拍图片核查",
+      "https://factcheck.afp.com/doc.afp.com.33C66F3"
+    ]
+  ],
+  "autogpt": [
+    [
+      "AutoGPT · 2023 年 3 月底项目提交记录",
+      "https://github.com/Significant-Gravitas/AutoGPT/commits?before=a00d880a3fd62373f53a0b0a45c9dcfdb45968e4+4410"
+    ],
+    [
+      "What is Auto-GPT and why does it matter? | TechCrunch",
+      "https://techcrunch.com/2023/04/22/what-is-auto-gpt-and-why-does-it-matter/"
+    ]
+  ],
+  "italy-stop": [
+    [
+      "意大利个人数据保护局 · 公告",
+      "https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/9870847"
+    ],
+    [
+      "美联社 · 当日报道",
+      "https://ny1.com/nyc/all-boroughs/ap-top-news/2023/03/31/italy-privacy-watchdog-blocks-chatgpt-citing-data-breach"
+    ]
+  ],
+  "class-detector": [
+    [
+      "范德堡大学 · 检测功能上线说明",
+      "https://www.vanderbilt.edu/brightspace/2023/04/04/turnitins-new-ai-writing-detection-and-what-it-means-for-your-teaching/"
+    ]
+  ],
+  "sam": [
+    [
+      "Segment Anything",
+      "https://ai.meta.com/research/publications/segment-anything/"
+    ]
+  ],
+  "water-ai": [
+    [
+      "arXiv · 初版与修订历史",
+      "https://arxiv.org/abs/2304.03271"
+    ]
+  ],
+  "generative-agents": [
+    [
+      "Generative Agents: Interactive Simulacra of Human Behavior",
+      "https://arxiv.org/abs/2304.03442"
+    ]
+  ],
+  "llava": [
+    [
+      "Visual Instruction Tuning",
+      "https://arxiv.org/abs/2304.08485"
+    ]
+  ],
+  "dino2": [
+    [
+      "DINOv2: State-of-the-art computer vision models with self-supervised learning",
+      "https://ai.meta.com/blog/dino-v2-computer-vision-self-supervised-learning/"
+    ]
+  ],
+  "photo-prize": [
+    [
+      "《卫报》 · 摄影奖争议",
+      "https://www.theguardian.com/technology/2023/apr/17/photographer-admits-prize-winning-image-was-ai-generated"
+    ]
+  ],
+  "voice-duet": [
+    [
+      "《卫报》· 平台下架及权利人回应",
+      "https://www.theguardian.com/music/2023/apr/18/ai-song-featuring-fake-drake-and-weeknd-vocals-pulled-from-streaming-services"
+    ]
+  ],
+  "deepmind": [
+    [
+      "Google DeepMind: Bringing together two world-class AI teams",
+      "https://blog.google/innovation-and-ai/technology/ai/april-ai-update/"
+    ]
+  ],
+  "baotou": [
+    [
+      "汕尾市公安局 · 事件经过与警方通报",
+      "https://www.shanwei.gov.cn/gdsw110/ywyw/jwyw/content/post_924837.html"
+    ],
+    [
+      "新华网 · 警方与记者调查换脸诈骗传言",
+      "https://www.xinhuanet.com/info/20230609/3723eb1dc022408bbbb5a08b27cd9e42/c.html"
+    ]
+  ],
+  "service-study": [
+    [
+      "斯坦福 HAI · 首版结果与访谈",
+      "https://hai.stanford.edu/news/will-generative-ai-make-you-more-productive-work-yes-only-if-youre-not-already-great-your-job%26nbsp"
+    ],
+    [
+      "NBER · 工作论文及修订记录",
+      "https://www.nber.org/system/files/working_papers/w31161/w31161.pdf"
+    ]
+  ],
+  "hugging-chat": [
+    [
+      "VentureBeat · 首发所用模型",
+      "https://venturebeat.com/ai/hugging-face-launches-open-source-version-of-chatgpt-in-bid-to-battle-openai"
+    ],
+    [
+      "The Decoder · 使用体验与开放范围",
+      "https://the-decoder.com/huggingchat-is-an-open-source-alternative-to-chatgpt/"
+    ]
+  ],
+  "italy-back": [
+    [
+      "意大利个人数据保护局 · 4 月 28 日后续说明",
+      "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/9881490"
+    ]
+  ],
+  "samsung-data": [
+    [
+      "彭博社 · 三星员工通知",
+      "https://news.bloomberglaw.com/ip-law/samsung-bans-staffs-ai-use-after-spotting-chatgpt-data-leak-2"
+    ],
+    [
+      "DIGITIMES · 同期报道",
+      "https://www.digitimes.com/news/a20230502VL210/chatgpt-samsung-software-big-data.html"
+    ]
+  ],
+  "hinton-warning": [
+    [
+      "路透社 · 采访报道",
+      "https://finance.yahoo.com/news/google-ai-pioneer-says-quit-084945307.html"
+    ],
+    [
+      "卫报 · 辛顿的理由",
+      "https://www.theguardian.com/technology/2023/may/02/geoffrey-hinton-godfather-of-ai-quits-google-warns-dangers-of-machine-learning"
+    ]
+  ],
+  "arena": [
+    [
+      "Chatbot Arena: Benchmarking LLMs in the Wild with Elo Ratings - LMSYS Org",
+      "https://www.lmsys.org/blog/2023-05-03-arena/"
+    ]
+  ],
+  "starcoder": [
+    [
+      "StarCoder: A State-of-the-Art LLM for Code",
+      "https://huggingface.co/blog/starcoder"
+    ]
+  ],
+  "palm2": [
+    [
+      "Google AI: What to know about the PaLM 2 large language model",
+      "https://blog.google/innovation-and-ai/products/google-palm-2-ai-large-language-model/"
+    ]
+  ],
+  "claude100": [
+    [
+      "Introducing 100K context windows",
+      "https://www.anthropic.com/news/100k-context-windows"
+    ]
+  ],
+  "tot": [
+    [
+      "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+      "https://arxiv.org/abs/2305.10601"
+    ]
+  ],
+  "texas-grades": [
+    [
+      "校方 · 关于农业课程作业的声明",
+      "https://www.etamu.edu/news/texas-am-university-commerce-addresses-concerns-about-chatgpt-in-ag-classroom/"
+    ],
+    [
+      "MIT · 教学误判事件记录",
+      "https://airisk.mit.edu/ai-incidents/538-texas-a-m-professor-misused-chatgpt-to-detect-ai-text"
+    ]
+  ],
+  "ios": [
+    [
+      "Introducing the ChatGPT app for iOS",
+      "https://openai.com/index/introducing-the-chatgpt-app-for-ios/"
+    ]
+  ],
+  "pentagon-image": [
+    [
+      "CNN · 假图传播与市场反应",
+      "https://krdo.com/money/cnn-business-consumer/2023/05/22/verified-twitter-accounts-share-fake-image-of-explosion-near-pentagon-causing-confusion/"
+    ],
+    [
+      "美国国防部 · 公开记录",
+      "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/Public_Affairs/23-F-0909_Pentagon_Tweet_2023.pdf"
+    ]
+  ],
+  "mms": [
+    [
+      "Meta · 多语种语音研究",
+      "https://about.fb.com/news/2023/05/ai-massively-multilingual-speech-technology/"
+    ]
+  ],
+  "qlora": [
+    [
+      "QLoRA: Efficient Finetuning of Quantized LLMs",
+      "https://arxiv.org/abs/2305.14314"
+    ]
+  ],
+  "voyager": [
+    [
+      "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+      "https://arxiv.org/abs/2305.16291"
+    ]
+  ],
+  "falcon": [
+    [
+      "TII · 5 月 25 日公告",
+      "https://www.tii.ae/news/uaes-technology-innovation-institute-launches-open-source-falcon-40b-large-language-model"
+    ]
+  ],
+  "dpo": [
+    [
+      "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+      "https://arxiv.org/abs/2305.18290"
+    ]
+  ],
+  "tessa": [
+    [
+      "《卫报》· 服务暂停与机构回应",
+      "https://www.theguardian.com/technology/2023/may/31/eating-disorder-hotline-union-ai-chatbot-harm"
+    ]
+  ],
+  "alphadev": [
+    [
+      "AlphaDev discovers faster sorting algorithms",
+      "https://deepmind.google/blog/alphadev-discovers-faster-sorting-algorithms/"
+    ]
+  ],
+  "function": [
+    [
+      "Function calling and other API updates",
+      "https://openai.com/index/function-calling-and-other-api-updates/"
+    ]
+  ],
+  "vllm": [
+    [
+      "vLLM: Easy, Fast, and Cheap LLM Serving with PagedAttention | vLLM Blog",
+      "https://blog.vllm.ai/2023/06/20/vllm.html"
+    ]
+  ],
+  "avianca": [
+    [
+      "美国联邦法院 · Mata 诉 Avianca 制裁令副本（PDF）",
+      "https://www.nhd.uscourts.gov/sites/default/files/pdf/Mata-v-Avianca-sanctions-order.PDF"
+    ],
+    [
+      "Justia · Mata v. Avianca，文件 54",
+      "https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1%3A2022cv01461/575368/54/"
+    ]
+  ],
+  "superalignment": [
+    [
+      "OpenAI · 团队目标与资源计划",
+      "https://openai.com/index/introducing-superalignment/"
+    ]
+  ],
+  "code-interpreter": [
+    [
+      "ChatGPT 更新记录 · 2023 年 7 月 6 日",
+      "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    ]
+  ],
+  "detector-bias": [
+    [
+      "PubMed · 论文及日期",
+      "https://pubmed.ncbi.nlm.nih.gov/37521038/"
+    ],
+    [
+      "Patterns · 检测器与非英语母语作者",
+      "https://www.sciencedirect.com/science/article/pii/S2666389923001307"
+    ],
+    [
+      "斯坦福 HAI · 研究说明",
+      "https://hai.stanford.edu/news/ai-detectors-biased-%09against-non-native-english-writers"
+    ]
+  ],
+  "claude2": [
+    [
+      "Claude 2",
+      "https://www.anthropic.com/news/claude-2"
+    ]
+  ],
+  "kenya-petition": [
+    [
+      "Citizen · 工人请愿与调查要求",
+      "https://citizen.digital/article/kenyan-moderators-behind-chatgpt-want-parliament-to-probe-openai-sama-over-exploitation-n323387"
+    ]
+  ],
+  "ap-data": [
+    [
+      "美联社 · 双方公告",
+      "https://www.ap.org/media-center/press-releases/2023/ap-open-ai-agree-to-share-select-news-content-and-technology-in-new-collaboration/"
+    ],
+    [
+      "美联社 · 授权范围",
+      "https://www.ap.org/media-center/ap-in-the-news/2023/chatgpt-maker-openai-signs-deal-with-ap-to-license-news-stories/"
+    ]
+  ],
+  "writing-trial": [
+    [
+      "论文 · PubMed 记录与摘要",
+      "https://pubmed.ncbi.nlm.nih.gov/37440646/"
+    ],
+    [
+      "麻省理工学院 · 任务与评分",
+      "https://news.mit.edu/2023/study-finds-chatgpt-boosts-worker-productivity-writing-0714"
+    ]
+  ],
+  "flash": [
+    [
+      "FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning",
+      "https://arxiv.org/abs/2307.08691"
+    ]
+  ],
+  "llama2": [
+    [
+      "Meta and Microsoft Introduce the Next Generation of Llama",
+      "https://about.fb.com/news/2023/07/llama-2/"
+    ]
+  ],
+  "classifier-stop": [
+    [
+      "OpenAI · 7 月 20 日更新",
+      "https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text/"
+    ]
+  ],
+  "voluntary": [
+    [
+      "OpenAI · 公司共同承诺",
+      "https://openai.com/index/moving-ai-governance-forward/"
+    ]
+  ],
+  "sdxl": [
+    [
+      "Announcing SDXL 1.0 — Stability AI",
+      "https://stability.ai/news-updates/stable-diffusion-sdxl-1-announcement"
+    ]
+  ],
+  "rt2": [
+    [
+      "RT-2: New model translates vision and language into action",
+      "https://deepmind.google/blog/rt-2-new-model-translates-vision-and-language-into-action/"
+    ]
+  ],
+  "audiocraft": [
+    [
+      "Meta AI · 音频研究工具",
+      "https://ai.meta.com/blog/audiocraft-musicgen-audiogen-encodec-generative-ai-audio"
+    ]
+  ],
+  "qwen": [
+    [
+      "Qwen 项目日志 · 2023.8.3",
+      "https://github.com/QwenLM/Qwen"
+    ]
+  ],
+  "zoom-terms": [
+    [
+      "Zoom · 条款说明与更新记录",
+      "https://www.zoom.com/en/blog/zooms-term-service-ai/"
+    ]
+  ],
+  "cnrule": [
+    [
+      "生成式人工智能服务管理暂行办法",
+      "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm"
+    ]
+  ],
+  "vanderbilt": [
+    [
+      "范德堡大学 · 停用决定及理由",
+      "https://www.vanderbilt.edu/brightspace/2023/08/16/guidance-on-ai-detection-and-why-were-disabling-turnitins-ai-detector/"
+    ]
+  ],
+  "seamless": [
+    [
+      "Meta · 按任务分列的语言范围",
+      "https://about.fb.com/news/2023/08/seamlessm4t-ai-translation-model/"
+    ]
+  ],
+  "code-llama": [
+    [
+      "Code Llama: Open Foundation Models for Code",
+      "https://ai.meta.com/research/publications/code-llama-open-foundation-models-for-code/"
+    ]
+  ],
+  "gpt-enterprise": [
+    [
+      "OpenAI · 企业版发布",
+      "https://openai.com/index/introducing-chatgpt-enterprise/"
+    ]
+  ],
+  "synthid": [
+    [
+      "Google DeepMind · SynthID 首次介绍",
+      "https://deepmind.google/blog/identifying-ai-generated-images-with-synthid/"
+    ]
+  ],
+  "cn-public": [
+    [
+      "新华社 · 多家企业产品开放",
+      "https://www.news.cn/2023-09/01/c_1212262673.htm"
+    ],
+    [
+      "北京市科委 · 首批产品面向公众",
+      "https://kw.beijing.gov.cn/xwdt/kcyx/xwdtyqqy/202309/t20230901_3821547.html"
+    ]
+  ],
+  "unesco-class": [
+    [
+      "联合国教科文组织 · 教育与科研指南",
+      "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research"
+    ],
+    [
+      "联合国教科文组织 · 发布说明",
+      "https://www.unesco.org/en/articles/unesco-governments-must-quickly-regulate-generative-ai-schools?hub=343"
+    ]
+  ],
+  "itutor": [
+    [
+      "EEOC · 关于 iTutorGroup 和解的公告",
+      "https://www.eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit"
+    ]
+  ],
+  "missense": [
+    [
+      "A catalogue of genetic mutations to help pinpoint the cause of diseases",
+      "https://deepmind.google/blog/a-catalogue-of-genetic-mutations-to-help-pinpoint-the-cause-of-diseases/"
+    ]
+  ],
+  "dalle": [
+    [
+      "DALL·E 3",
+      "https://openai.com/index/dall-e-3/"
+    ],
+    [
+      "DALL-E 3 Announcement, Coming Soon - Community",
+      "https://community.openai.com/t/dall-e-3-announcement-coming-soon/385170"
+    ]
+  ],
+  "jagged": [
+    [
+      "哈佛商学院 · 研究介绍",
+      "https://aiinstitute.hbs.edu/navigating-the-jagged-technological-frontier/"
+    ],
+    [
+      "研究团队 · 论文",
+      "https://www.hbs.edu/ris/download.aspx?name=24-013.pdf"
+    ]
+  ],
+  "vision": [
+    [
+      "ChatGPT can now see, hear, and speak",
+      "https://openai.com/index/chatgpt-can-now-see-hear-and-speak/"
+    ]
+  ],
+  "autogen": [
+    [
+      "AutoGen: Enabling next-generation large language model applications - Microsoft Research",
+      "https://www.microsoft.com/en-us/research/blog/autogen-enabling-next-generation-large-language-model-applications/"
+    ]
+  ],
+  "mistral": [
+    [
+      "Mistral 7B",
+      "https://mistral.ai/news/announcing-mistral-7b/"
+    ]
+  ],
+  "wga": [
+    [
+      "美联社 · 罢工结束",
+      "https://ny1.com/nyc/all-boroughs/news/2023/09/27/wga-strike-to-end-wednesday"
+    ],
+    [
+      "美国编剧工会 · 合同中的人工智能条款",
+      "https://www.wga.org/contracts/know-your-rights/artificial-intelligence"
+    ],
+    [
+      "美国编剧工会 · 2023 年协议摘要",
+      "https://www.wgacontract2023.org/WGAContract/files/WGA-Negotiations-Tentative-Agreement.pdf"
+    ]
+  ],
+  "human-control": [
+    [
+      "红十字国际委员会 · 中文呼吁",
+      "https://www.icrc.org/zh/document/joint-call-un-and-icrc-establish-prohibitions-and-restrictions-autonomous-weapons-systems"
+    ],
+    [
+      "红十字国际委员会 · 联合声明",
+      "https://www.icrc.org/en/document/joint-call-un-and-icrc-establish-prohibitions-and-restrictions-autonomous-weapons-systems"
+    ]
+  ],
+  "swe": [
+    [
+      "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+      "https://arxiv.org/abs/2310.06770"
+    ]
+  ],
+  "memgpt": [
+    [
+      "MemGPT: Towards LLMs as Operating Systems",
+      "https://arxiv.org/abs/2310.08560"
+    ]
+  ],
+  "cruise-stop": [
+    [
+      "加州机动车辆管理局 · 暂停许可声明",
+      "https://www.dmv.ca.gov/portal/news-and-media/dmv-statement-on-cruise-llc-suspension/"
+    ]
+  ],
+  "contamination": [
+    [
+      "arXiv · Proving Test Set Contamination in Black-Box Language Models",
+      "https://arxiv.org/abs/2310.17623"
+    ]
+  ],
+  "exec-ai": [
+    [
+      "美国政府出版局 · 行政令原文",
+      "https://www.govinfo.gov/content/pkg/DCPD-202300949/html/DCPD-202300949.htm"
+    ],
+    [
+      "美国政府出版局 · 后续撤销记录",
+      "https://www.govinfo.gov/content/pkg/CDOC-119hdoc28/pdf/CDOC-119hdoc28.pdf"
+    ]
+  ],
+  "bletchley": [
+    [
+      "AI Safety Summit 2023: The Bletchley Declaration - GOV.UK",
+      "https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration"
+    ]
+  ],
+  "deepseek-coder": [
+    [
+      "DeepSeek Coder 33B | Epoch AI",
+      "https://epoch.ai/models/deepseek-coder-33b"
+    ],
+    [
+      "DeepSeek Coder · 项目说明与模型列表",
+      "https://github.com/deepseek-ai/DeepSeek-Coder"
+    ]
+  ],
+  "beatles": [
+    [
+      "披头士乐队 · 制作团队与发行说明",
+      "https://www.thebeatles.com/announcement"
+    ],
+    [
+      "美国录音学院 · 制作人访谈",
+      "https://www.grammy.com/news/the-beatles-last-song-now-and-then-giles-martin-interview/"
+    ]
+  ],
+  "grok": [
+    [
+      "Announcing Grok | SpaceX Super Intelligence",
+      "https://x.ai/news/grok"
+    ]
+  ],
+  "gpts": [
+    [
+      "Introducing GPTs",
+      "https://openai.com/index/introducing-gpts/"
+    ]
+  ],
+  "gpt4-turbo": [
+    [
+      "New models and developer products announced at DevDay",
+      "https://openai.com/index/new-models-and-developer-products-announced-at-devday/"
+    ]
+  ],
+  "h200": [
+    [
+      "NVIDIA · 架构与显存",
+      "https://nvidianews.nvidia.com/news/nvidia-supercharges-hopper-the-worlds-leading-ai-computing-platform"
+    ]
+  ],
+  "grcast": [
+    [
+      "GraphCast: AI model for faster and more accurate global weather forecasting",
+      "https://deepmind.google/blog/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting/"
+    ],
+    [
+      "GraphCast: Learned Global Weather Forecasting",
+      "https://deepmind.google/research/publications/22598/"
+    ]
+  ],
+  "altman-out": [
+    [
+      "OpenAI · 当日人事公告",
+      "https://openai.com/index/openai-announces-leadership-transition/"
+    ]
+  ],
+  "stable-video": [
+    [
+      "Introducing Stable Video Diffusion — Stability AI",
+      "https://stability.ai/news-updates/stable-video-diffusion-open-ai-video-model"
+    ]
+  ],
+  "gaia": [
+    [
+      "GAIA: a benchmark for General AI Assistants",
+      "https://arxiv.org/abs/2311.12983"
+    ]
+  ],
+  "bj-art": [
+    [
+      "北京日报 · 判决日期及理由",
+      "https://news.bjd.com.cn/2023/12/20/10654152.shtml"
+    ],
+    [
+      "北京日报 · 一审生效报道",
+      "https://news.bjd.com.cn/2023/12/27/10660411.shtml"
+    ]
+  ],
+  "sports-authors": [
+    [
+      "Futurism · 调查及出版商回复",
+      "https://futurism.com/sports-illustrated-ai-generated-writers"
+    ],
+    [
+      "Boston.com · 跟进报道",
+      "https://www.boston.com/news/media/2023/11/29/sports-illustrated-latest-media-company-ai-experiment-gone-wrong/"
+    ]
+  ],
+  "gnome": [
+    [
+      "Millions of new materials discovered with deep learning",
+      "https://deepmind.google/blog/millions-of-new-materials-discovered-with-deep-learning/"
+    ]
+  ],
+  "board": [
+    [
+      "Sam Altman returns as CEO, OpenAI has a new initial board",
+      "https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board/"
+    ]
+  ],
+  "mamba": [
+    [
+      "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+      "https://arxiv.org/abs/2312.00752"
+    ]
+  ],
+  "sag": [
+    [
+      "SAG-AFTRA · 会员投票结果",
+      "https://www.sagaftra.org/sag-aftra-members-approve-2023-tvtheatrical-contracts-tentative-agreement"
+    ],
+    [
+      "SAG-AFTRA · 合同和附加资料",
+      "https://www.sagaftra.org/contracts-industry-resources/contracts/2023-tvtheatrical-contracts"
+    ],
+    [
+      "《卫报》· 表决报道",
+      "https://www.theguardian.com/culture/2023/dec/05/sag-aftra-union-ratifies-contract-hollywood-studios"
+    ]
+  ],
+  "gemini": [
+    [
+      "Introducing Gemini: Google’s most capable AI model yet",
+      "https://blog.google/innovation-and-ai/technology/ai/google-gemini-ai/"
+    ]
+  ],
+  "eu-deal": [
+    [
+      "Commission welcomes political agreement on Artificial Intelligence Act* - European Commission Representation in Cyprus",
+      "https://cyprus.representation.ec.europa.eu/news/commission-welcomes-political-agreement-artificial-intelligence-act-2023-12-09_en"
+    ],
+    [
+      "Artificial intelligence act - Consilium",
+      "https://www.consilium.europa.eu/en/policies/artificial-intelligence-act/"
+    ]
+  ],
+  "mixtral": [
+    [
+      "Mixtral of experts",
+      "https://mistral.ai/news/mixtral-of-experts/"
+    ]
+  ],
+  "axel-springer": [
+    [
+      "OpenAI · 出版合作公告",
+      "https://openai.com/index/axel-springer-partnership/"
+    ],
+    [
+      "开发者社区 · 合作说明",
+      "https://community.openai.com/t/openai-partners-with-major-news-publisher-axel-springer/557375"
+    ]
+  ],
+  "funsearch": [
+    [
+      "FunSearch: Making new discoveries in mathematical sciences using Large Language Models",
+      "https://deepmind.google/blog/funsearch-making-new-discoveries-in-mathematical-sciences-using-large-language-models/"
+    ]
+  ],
+  "rag": [
+    [
+      "Retrieval-Augmented Generation for Large Language Models: A Survey",
+      "https://arxiv.org/abs/2312.10997"
+    ],
+    [
+      "延伸阅读 · Retrieval-Augmented Generation（2020）",
+      "https://arxiv.org/abs/2005.11401"
+    ]
+  ],
+  "rite-aid": [
+    [
+      "FTC · Rite Aid 案件时间表",
+      "https://www.ftc.gov/legal-library/browse/cases-proceedings/2023190-rite-aid-corporation-ftc-v"
+    ],
+    [
+      "《卫报》· 错误匹配与监管处置",
+      "https://www.theguardian.com/technology/2023/dec/20/rite-aid-shoplifting-facial-recognition-ftc-settlement"
+    ]
+  ],
+  "un-laws": [
+    [
+      "联合国 · 第78/241号决议",
+      "https://digitallibrary.un.org/record/4033027/files/A_RES_78_241-EN.pdf"
+    ]
+  ],
+  "nyt": [
+    [
+      "The New York Times sues OpenAI and Microsoft for using its stories to train chatbots",
+      "https://apnews.com/article/6ea53a8ad3efa06ee4643b697df0ba57"
+    ],
+    [
+      "OpenAI and journalism",
+      "https://openai.com/index/openai-and-journalism/"
+    ]
+  ],
+  "east-west": [
+    [
+      "国家发展改革委 · 实施意见",
+      "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202312/t20231229_1363000.html"
+    ]
+  ]
+}

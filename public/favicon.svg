@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="ice" gradientUnits="userSpaceOnUse" x1="20" y1="10" x2="44" y2="54">
+      <stop stop-color="#fff"/><stop offset=".44" stop-color="#b5dbff"/><stop offset="1" stop-color="#528cff"/>
+    </linearGradient>
+    <radialGradient id="night"><stop stop-color="#142848"/><stop offset="1" stop-color="#060b17"/></radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#night)"/>
+  <g fill="none" stroke="url(#ice)" transform="rotate(-37 32 32)">
+    <ellipse cx="32" cy="32" rx="30" ry="11" stroke-width="3.4"/>
+    <ellipse cx="32" cy="32" rx="24" ry="19" stroke-width="3.2"/>
+    <ellipse cx="32" cy="32" rx="17" ry="24" stroke-width="3"/>
+  </g>
+  <circle cx="51" cy="13.7" r="4.3" fill="#dfedff"/>
+</svg>

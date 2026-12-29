@@ -1,0 +1,60 @@
+{
+  "chatgpt": [
+    [
+      "Introducing ChatGPT",
+      "https://openai.com/index/chatgpt/"
+    ],
+    [
+      "How People Use ChatGPT",
+      "https://cdn.openai.com/pdf/a253471f-8260-40c6-a2cc-aa93fe9f142e/economic-research-chatgpt-usage-paper.pdf"
+    ]
+  ],
+  "stack-ban": [
+    [
+      "Stack Overflow Meta · 12 月 5 日的政策版本",
+      "https://meta.stackoverflow.com/revisions/421831/1"
+    ],
+    [
+      "Stack Overflow Meta · 政策与修订",
+      "https://meta.stackoverflow.com/questions/421831/policy-generative-ai-e-g-chatgpt-is-banned/423207"
+    ]
+  ],
+  "alphacode": [
+    [
+      "Competitive programming with AlphaCode",
+      "https://deepmind.google/blog/competitive-programming-with-alphacode/"
+    ],
+    [
+      "Competition-level code generation with AlphaCode · Science",
+      "https://www.science.org/doi/10.1126/science.abq1158"
+    ]
+  ],
+  "cai": [
+    [
+      "Constitutional AI: Harmlessness from AI feedback",
+      "https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback"
+    ],
+    [
+      "Constitutional AI: Harmlessness from AI Feedback",
+      "https://arxiv.org/abs/2212.08073"
+    ]
+  ],
+  "pointe": [
+    [
+      "Point-E: A system for generating 3D point clouds from complex prompts",
+      "https://openai.com/index/point-e/"
+    ]
+  ],
+  "self-instruct": [
+    [
+      "Self-Instruct: Aligning Language Models with Self-Generated Instructions",
+      "https://arxiv.org/abs/2212.10560"
+    ]
+  ],
+  "medpalm": [
+    [
+      "Large Language Models Encode Clinical Knowledge",
+      "https://arxiv.org/abs/2212.13138"
+    ]
+  ]
+}
